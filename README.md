@@ -92,6 +92,28 @@ git add -p
 
 ---
 
+### `git stash`
+
+Guarda temporariamente alterações locais não commitadas, limpando o diretório de trabalho para trocar de contexto rapidamente.
+
+```bash
+git stash
+# Salva mudanças atuais (tracked) e restaura o estado limpo da branch
+```
+
+---
+
+### `git stash pop`
+
+Restaura as alterações salvas mais recentes e remove elas da pilha de stash, aplicando de volta no working directory.
+
+```bash
+git stash pop
+# Aplica o último stash e o remove da lista
+```
+
+---
+
 ### `git diff`
 Mostra o que foi **modificado mas ainda não está no stage**.
 ```bash
